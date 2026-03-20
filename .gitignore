@@ -1,0 +1,49 @@
+# IDE and Editor Files
+.idea/
+.vscode/
+*.iml
+*.project
+*.classpath
+*.factorypath
+
+# Build Output
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+build-*.log
+
+# Maven Wrapper
+.mvn/
+mvnw
+mvnw.cmd
+
+# JVM Crash Logs
+hs_err_pid*
+replay_pid*
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+._*
+
+# Local Configuration
+application-local.properties
+application-dev.properties
+application-prod.properties
+
+# Log Files
+*.log
+logs/
+
+# Secrets and Sensitive Information
+secrets.yml
+*.env
+
+# Temporary Files
+*.tmp
+*.swp
+*~
